@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Δημιουργία Λογαριασμού — Table Manager</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="auth-wrapper">
+        <div class="auth-card">
+            <h2>Δημιουργία Λογαριασμού</h2>
+            <form id="createAccountForm" class="auth-form">
+                <label for="newUsername">Όνομα Χρήστη</label>
+                <input type="text" id="newUsername" autocomplete="username" required placeholder="Εισάγετε το όνομα χρήστη σας" />
+
+                <label for="newPassword">Κωδικός</label>
+                <input type="password" id="newPassword" autocomplete="new-password" required placeholder="Εισάγετε τον κωδικό σας" />
+
+                <button type="submit" class="primary">Δημιουργία</button>
+            </form>
+            <p class="hint">Δημιουργήστε ένα νέο λογαριασμό για να ξεκινήσετε</p>
+            <p class="auth-alt">Έχεις ήδη λογαριασμό; <a href="index.html">Σύνδεση</a></p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

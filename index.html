@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Σύνδεση — Table Manager</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="auth-wrapper">
+        <div class="auth-card">
+            <h2>Σύνδεση</h2>
+            <form id="loginForm" class="auth-form">
+                <label for="username">Όνομα Χρήστη</label>
+                <input type="text" id="username" autocomplete="username" required placeholder="Εισάγετε το όνομα χρήστη σας" />
+
+                <label for="password">Κωδικός</label>
+                <input type="password" id="password" autocomplete="current-password" required placeholder="Εισάγετε τον κωδικό σας" />
+
+                <button type="submit" class="primary">Σύνδεση</button>
+            </form>
+            <p class="hint">Κάνε σύνδεση με τα στοιχεία σου</p>
+            <p class="auth-alt">Δεν έχεις λογαριασμό; <a href="create_account.html">Δημιουργία Λογαριασμού</a></p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

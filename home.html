@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Καταστήματα — Table Manager</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand">Table Manager</div>
+        <div class="right">
+            <div id="userInfo" class="user-info">
+                <span id="userLabel"></span>
+                <button class="icon small" onclick="openSettings()" title="Ρυθμίσεις">⚙</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>Τα Καταστήματά Σου</h2>
+
+        <div class="actions">
+            <button onclick="createNewStore()" class="primary">Νέο Κατάστημα</button>
+            <button onclick="openBulkDeletePopUp()" class="danger">Διαγραφή Επιλεγμένων</button>
+        </div>
+
+        <div id="storeList" class="store-list" aria-live="polite">
+            <!-- Καταστήματα θα φορτωθούν δυναμικά -->
+        </div>
+        <p class="hint">Κάνε κλικ σε ένα κατάστημα για να διαχειριστείς τις κρατήσεις του.</p>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Κρατήσεις — Table Manager</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand">Table Manager</div>
+        <div class="right">
+            <div id="userInfoReservation" class="user-info">
+                <span id="userLabelReservation"></span>
+                <button class="icon small" onclick="openSettings()" title="Ρυθμίσεις">⚙</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container reservation-page">
+        <div id="reservationHeader" class="reservation-header">
+            <!-- Εμφανίζει όνομα καταστήματος + σύνοψη -->
+        </div>
+
+        <div id="tableContainer" class="table-container" aria-live="polite">
+            <!-- Τραπέζια θα φορτωθούν δυναμικά -->
+        </div>
+
+        <div class="bottom-actions">
+            <button onclick="backToStores()" class="primary">Πίσω στα Καταστήματα</button>
+        </div>
+        <p class="hint">Κάνε κλικ σε ένα τραπέζι για να δεις ή να επεξεργαστείς την κράτηση.</p>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
